@@ -60,7 +60,7 @@ stdenv.mkDerivation (finalAttrs: {
     homepage = "https://github.com/DonIsaac/zlint";
     changelog = "https://github.com/DonIsaac/zlint/releases/tag/v${finalAttrs.version}";
     license = lib.licenses.mit;
-    maintainers = with lib.maintainers; [ christoph-heiss ];
+    maintainers = [ ];
     mainProgram = "zlint";
     inherit (zig.meta) platforms;
   };
