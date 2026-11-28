@@ -51,10 +51,7 @@ buildGoModule (finalAttrs: {
     homepage = "https://github.com/mroth/scmpuff";
     changelog = "https://github.com/mroth/scmpuff/releases/tag/v${finalAttrs.version}";
     license = lib.licenses.mit;
-    maintainers = with lib.maintainers; [
-      cpcloud
-      christoph-heiss
-    ];
+    maintainers = with lib.maintainers; [ cpcloud ];
     mainProgram = "scmpuff";
   };
 })
